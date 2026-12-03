@@ -19,7 +19,7 @@ A través de esta plataforma, los usuarios pueden interactuar con filtros dinám
 ---
 
 ##  Vista Previa del Dashboard
-*(Inserta aquí la captura de pantalla de tu dashboard en funcionamiento)*
+
 ![Vista Previa del Dashboard]    <img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/e0188a07-a7c7-4310-93a0-f9493af11b40" />
 
 
